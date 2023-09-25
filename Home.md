@@ -1,6 +1,6 @@
 Welcome to the the-client-website wiki!
 
-* Analyseren
-* Ontwerpen
-* Bouwen
-* Integreren
+* [Analyseren](https://github.com/Annevd/the-client-website/wiki/Analyseren)
+*
+*
+* 
