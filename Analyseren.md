@@ -50,4 +50,10 @@ Vandaag zijn we begonnen met de tweede sprint 'The Client'. We hebben samen in e
 * Doelgroep: gebruikers van familieabonnementen van de OBA, mensen van verschillende nationaliteiten en niveau digitale vaardigheid.
 * OBA wil een laagdrempelige en toegankelijke omgeving voor hun gebruikers, dit door minder tekst en meer visuele cues, een modern en overzichtelijk uiterlijk.
 * De mijn-OBA omgeving is nu niet erg toegankelijk en ziet er niet aantrekkelijk uit, het is verwarrend en lastig te navigeren.
-* De website wordt nu voornamelijk gebruikt op de desktop. Er is wel een toename in mobiele gebruikers, dus de mobiele versie moet ook toegankelijk zijn. 
+* De website wordt nu voornamelijk gebruikt op de desktop. Er is wel een toename in mobiele gebruikers, dus de mobiele versie moet ook toegankelijk zijn.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+**Dit is de mindmap die ik erbij had gemaakt:**
+
+![IMG-8623](https://github.com/Annevd/the-client-website/assets/144004647/b999c209-d452-4c05-ad22-88c945c3942c)
+
