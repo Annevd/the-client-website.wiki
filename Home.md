@@ -1,6 +1,6 @@
 Welcome to the the-client-website wiki!
 
-* [📝 Debriefing]()
+* [📝 Debriefing](https://github.com/Annevd/the-client-website/wiki/Debriefing)
 * [🔍 Analyseren](https://github.com/Annevd/the-client-website/wiki/Analyseren)
 * [✏️ Ontwerpen](https://github.com/Annevd/the-client-website/wiki/Ontwerpen)
 * [🔨 Bouwen](https://github.com/Annevd/the-client-website/wiki/Bouwen)
