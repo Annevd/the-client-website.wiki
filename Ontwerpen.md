@@ -14,7 +14,7 @@ De **user story** die ik heb gekozen is: **#7 Als OBA lid wil ik als ik boeken o
 
 Van deze schetsen heb ik er één uitgekozen en dit uitgewerkt als HiFi schets voor mobiel én desktop. Vervolgens heb ik hier een breakdownschets van gemaakt. Ik weet alleen nog niet zeker of ik de aanbevolen activiteiten in een carrousel ga doen of gewoon naast/onder elkaar.
 
-![IMG-8631](https://github.com/Annevd/the-client-website/assets/144004647/3089f425-48f1-4b39-a17a-090f3249a30c)
+![IMG-8634](https://github.com/Annevd/the-client-website/assets/144004647/909e643c-b3f2-4354-ba0a-5af0d492dbe0)
 ![IMG-8625](https://github.com/Annevd/the-client-website/assets/144004647/a9d43b3c-c4cb-4949-9243-243d443b93fa)
 ![IMG-8629](https://github.com/Annevd/the-client-website/assets/144004647/0be1107e-ef6c-45c9-9f48-97fbfc415e9b)
 ![IMG-8627](https://github.com/Annevd/the-client-website/assets/144004647/7f3c0b91-acd3-43c9-b044-3e719725d795)
