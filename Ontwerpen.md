@@ -24,3 +24,17 @@ Van deze schetsen heb ik er één uitgekozen en dit uitgewerkt als HiFi schets v
 Na de les van Suus over HTML sectioning heb ik de feedback gekregen om te kijken of ik bepaalde divs niet beter in een section of article kon veranderen. Aan de hand van deze feedback heb ik een nieuwe breakdownschets gemaakt.
 
 ![IMG-8633](https://github.com/Annevd/the-client-website/assets/144004647/9f2ea607-2374-44ca-9c7b-464450eb8823)
+
+### 29-9-2023
+
+Vandaag begin ik opnieuw aan een nieuwe User Story aangezien ik eerst aan de verkeerde heb gewerkt. De nieuwe, kloppende User Story gaat als volgt:
+
+Toon in een overzicht alle abonnementen van een familie met een verwijzing naar een indiviueel profiel van elk familielid.
+
+Functies:
+
+* Familieleden
+* Beschikbare diensten
+* Laatst geleende boeken
+* In te leveren boeken om boete te voorkomen
+
