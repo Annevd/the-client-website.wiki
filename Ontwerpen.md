@@ -29,7 +29,7 @@ Na de les van Suus over HTML sectioning heb ik de feedback gekregen om te kijken
 
 Vandaag begin ik opnieuw aan een nieuwe User Story aangezien ik eerst aan de verkeerde heb gewerkt. De nieuwe, kloppende User Story gaat als volgt:
 
-Toon in een overzicht alle abonnementen van een familie met een verwijzing naar een indiviueel profiel van elk familielid.
+> Toon in een overzicht alle abonnementen van een familie met een verwijzing naar een individueel profiel van elk familielid.
 
 Functies:
 
@@ -37,4 +37,16 @@ Functies:
 * Beschikbare diensten
 * Laatst geleende boeken
 * In te leveren boeken om boete te voorkomen
+
+Deze functies hebben wij verdeeld over ons team waarvan ik mij bezig ga houden met de laatst geleende boeken.
+
+Aan de hand van de feedback heb ik mijn oorspronkelijke schetsen aangepast en verbeterd. Ik hou eigenlijk hetzelfde design aan, alleen gaat het nu over uitleengeschiedenis in plaats van reserveringen.
+
+**Mijn oorspronkelijke 8 schetsen:**
+
+![IMG-8637](https://github.com/Annevd/the-client-website/assets/144004647/aca3d6a2-9be8-493e-8559-11a8160b4342)
+
+Verder houd ik mijn originele breakdownschets en design aan omdat verder alleen de tekst 'Reserveringen' veranderd hoeft te worden.
+
+
 
