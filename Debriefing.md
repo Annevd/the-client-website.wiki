@@ -3,7 +3,7 @@
 **Contactgegevens**
 * Bedrijfsnaam: openbare bibliotheek van Amsterdam
 * Voor-en achternaam contactpersoon: Mark Vos
-* Contactgegevens van contactpersoon: m.vos@oba.nl, 0634500414 
+* Contactgegevens van contactpersoon: ********
 * Datum aanvraag: 25 september 2023
 * Datum oplevering: 13 oktober 2023
 
