@@ -46,3 +46,15 @@
 * OBA wil een laagdrempelige en toegankelijke omgeving voor hun gebruikers, dit door minder tekst en meer visuele cues, een modern en overzichtelijk uiterlijk.
 * De mijn-OBA omgeving is nu niet erg toegankelijk en ziet er niet aantrekkelijk uit, het is verwarrend en lastig te navigeren.
 * De website wordt nu voornamelijk gebruikt op de desktop. Er is wel een toename in mobiele gebruikers, dus de mobiele versie moet ook toegankelijk zijn.
+
+## Feedback
+
+Wij hebben de volgende dag gelijk feedback ontvangen van de opdrachtgever.
+Een paar punten waren:
+
+* Het OBA aanbod is nog veel breder dan dat wij beschreven hadden. Bijgevoegd zaten een paar links die verwezen naar nog meer aanbod van OBA. Het is belangrijk dat we dat goed integreren in de website omdat veel klanten niet weten dat OBA zo'n groot aanbod heeft.
+* Als toevoeging bij Unique selling points: je mag hier zijn zonder dat je iets hoeft te doen (transactie). Je hoeft niets te lezen, kopen of aangesproken worden op dat je niets aan het doen bent.
+* OBA wil graag de digitale service gelijk maken aan de fysieke service.
+* Wij werken aan het nieuwe OBA platform.
+* Naast dat de omgeving nu niet goed toegankelijk is en moeilijk te navigeren is, is het ook niet duidelijk genoeg van welke voorzieningen er gebruik gemaakt kan worden.
+* Doelgroep: gebruikers van familieabonnementen van de OBA, mensen van verschillende nationaliteiten, niveau digitale vaardigheid **én taalvaardigheid**.
