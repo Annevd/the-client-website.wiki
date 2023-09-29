@@ -1,1 +1,14 @@
-Issues
+### 29-9-2023
+
+# Feedback:
+
+Tijdens de design review heb ik meerdere punten van feedback gehad van klasgenoten, tweedejaars studenten en docenten. Nu ben ik er wel achter gekomen dat ik heb gewerkt aan de verkeerde User Story, maar voor voorgaande User Story komt het neer op deze punten:
+
+* Misschien kijken naar een optie om de aanbevolen activiteiten te verbergen.
+* Bij de schetsen opschrijven om welke pagina het gaat.
+* Minder div gebruiken, verdiepen in Html sectioning.
+* Kaders netjes en duidelijk tekenen.
+* In de schetsen al gebruik maken van visuele hiërarchie zoals dikke lijnen, kleur, etc.
+* Nog duidelijker zijn met het aangeven van functionaliteit, moet je scrollen of is het een carrousel? 
+* Denken aan hiërarchie van h1, h1 en h3 i.v.m bijv. screenreaders.
+
