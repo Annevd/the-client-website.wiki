@@ -23,4 +23,4 @@ Bij bovenstaande media query heb ik gekeken naar vanaf waar mijn layout niet mee
 
 ![Schermafbeelding 2023-10-04 163722](https://github.com/Annevd/the-client-website/assets/144004647/7e88c1ca-24ce-4efc-ad20-76cc45673726)
 
-
+Vanaf grotere schermen, in dit geval 850px, wil ik niet meer dat de content in één kolom in het midden staat dus maak ik nu gebruik van flex en grid om de content naast elkaar te zetten.
