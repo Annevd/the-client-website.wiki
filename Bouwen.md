@@ -24,3 +24,14 @@ Bij bovenstaande media query heb ik gekeken naar vanaf waar mijn layout niet mee
 ![Schermafbeelding 2023-10-04 163722](https://github.com/Annevd/the-client-website/assets/144004647/7e88c1ca-24ce-4efc-ad20-76cc45673726)
 
 Vanaf grotere schermen, in dit geval 850px, wil ik niet meer dat de content in één kolom in het midden staat dus maak ik nu gebruik van flex en grid om de content naast elkaar te zetten.
+
+### 5-10-2023
+
+Onder de h1 heb ik een paar filter opties toegevoegd. Hier zou je eventueel later op kunnen klikken zodat alleen de uitleengeschiedenis van het geselecteerde filter te zien is.
+
+![Schermafbeelding 2023-10-05 164549](https://github.com/Annevd/the-client-website/assets/144004647/7ea0bbf8-6cbe-4432-85b2-34b888a1dac2)
+![Schermafbeelding 2023-10-05 164520](https://github.com/Annevd/the-client-website/assets/144004647/ec406bf1-c909-4149-a3cf-088115de451b)
+
+Ik heb voor de filters een div gemaakt met de class "buttons" en daarin de 3 buttons voor de filter-opties gezet. Deze heb ik vervolgens de juiste styling gegeven door de class selector .buttons en element selector button te gebruiken.
+
+Ook heb ik bij de media queries de pixels veranderd naar een EM unit. Nu is 520px 32em, en 850px 53em.
