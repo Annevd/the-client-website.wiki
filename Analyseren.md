@@ -19,7 +19,7 @@ Toon in een overzicht alle abonnementen van een familie met een verwijzing naar 
 
 Functies:
 
-Familieleden
-Beschikbare diensten
-Laatst geleende boeken
-In te leveren boeken om boete te voorkomen
+* Familieleden
+* Beschikbare diensten
+* Laatst geleende boeken
+* In te leveren boeken om boete te voorkomen
