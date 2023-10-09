@@ -32,6 +32,7 @@ Ik werk aan de hand van 5 gekozen code conventions uit [deze bron](https://googl
 
 ![Schermafbeelding 2023-10-09 105725](https://github.com/Annevd/the-client-website/assets/144004647/0fa36650-7aef-487c-83e9-4e149caf994d)
 
+# Process
 
 ### 28-9-2023
 
