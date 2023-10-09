@@ -72,3 +72,22 @@ Onder de h1 heb ik een paar filter opties toegevoegd. Hier zou je eventueel late
 Ik heb voor de filters een div gemaakt met de class "buttons" en daarin de 3 buttons voor de filter-opties gezet. Deze heb ik vervolgens de juiste styling gegeven door de class selector .buttons en element selector button te gebruiken.
 
 Ook heb ik bij de media queries de pixels veranderd naar een EM unit. Nu is 520px 32em, en 850px 53em.
+
+### 9-10-2023
+
+Ik heb de kleur van de filter buttons veranderd naar een rode achtergrond met witte tekst zodat ze meer opvallen dan de andere buttons.
+```CSS
+background: var(--primary-color);
+font-family: AvenirMedium;
+font-size: 1rem;
+color: white;
+```
+Ook heb ik doorgelinkt naar de websites van mijn groepsgenoten.
+```CSS
+<li class="nav-link">
+  <a href="https://lisagjh.github.io/the-client-website/">
+    <i class='bx bx-bookmark icon'></i> 
+      <p class="text nav-text">Diensten en Producten</p>
+  </a>
+</li>
+```
