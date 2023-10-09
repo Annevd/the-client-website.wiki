@@ -1,5 +1,3 @@
-### 29-9-2023
-
 # Feedback:
 
 Tijdens de design review heb ik meerdere punten van feedback gehad van klasgenoten, tweedejaars studenten en docenten. Nu ben ik er wel achter gekomen dat ik heb gewerkt aan de verkeerde User Story, maar voor voorgaande User Story komt het neer op deze punten:
@@ -12,7 +10,7 @@ Tijdens de design review heb ik meerdere punten van feedback gehad van klasgenot
 * Nog duidelijker zijn met het aangeven van functionaliteit, moet je scrollen of is het een carrousel? 
 * Denken aan hiërarchie van h1, h1 en h3 i.v.m bijv. screenreaders.
 
-**Ook heb ik me beziggehouden met een aantal issues:**
+## **Ook heb ik me beziggehouden met een aantal issues:**
 
 ![Schermafbeelding 2023-09-29 161023](https://github.com/Annevd/the-client-website/assets/144004647/ca492468-217f-46b8-a595-6f1cd143096e)
 ![Schermafbeelding 2023-09-29 161151](https://github.com/Annevd/the-client-website/assets/144004647/85cda914-adfd-487b-8f4a-203c33d08c2c)
