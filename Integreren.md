@@ -1,1 +1,1 @@
-test
+De website staat online via GitHub Pages.
