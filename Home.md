@@ -1,4 +1,4 @@
-Welcome to the the-client-website wiki!
+Welkom bij mijn the-client-site wiki!
 
 * [📝 Debriefing](https://github.com/Annevd/the-client-website/wiki/Debriefing)
 * [🔍 Analyseren](https://github.com/Annevd/the-client-website/wiki/Analyseren)
