@@ -34,14 +34,14 @@ Ik werk aan de hand van 5 gekozen code conventions uit [deze bron](https://googl
 
 # Process
 
-### 28-9-2023
+### 🗓️ 28 september 2023
 
 Aan de hand van de nieuwe breakdownschets die ik vandaag gemaakt heb, ben ik begonnen met het bouwen van de website. Met de OBA website van Amber als uitgangspunt, heb ik al mijn Html geschreven in een nieuwe Html-file voor bij het tabje 'reserveringen'. Deze heb ik ook gelinkt vanuit de index.html.
 
 ![Schermafbeelding 2023-09-28 154604](https://github.com/Annevd/the-client-website/assets/144004647/0a917a92-2cef-4249-ad09-885dbe65ba38)
 
 
-### 3-10-2023
+### 🗓️ 3 oktober 2023
 
 Vandaag ben ik begonnen met de css voor mobile-first.
 
@@ -50,7 +50,7 @@ Vandaag ben ik begonnen met de css voor mobile-first.
 Ik heb op de main gebruik gemaakt van flex met de flex-direction: column; omdat ik de content op een smal scherm onder elkaar wil hebben.
 Daarnaast heb ik op de andere elementen justify-content: center; en align-text: center; omdat ik ook de content op een smal scherm in het midden wil hebben. 
 
-### 4-10-2023
+### 🗓️ 4 oktober 2023
 
 Na mijn layout op een smal scherm afgemaakt te hebben ben ik verder gegaan naar grotere schermen via media queries. Deze keer heb gebruik gemaakt van min-width in plaats van max-width omdat ik nu van klein naar groot werk.
 
@@ -62,7 +62,7 @@ Bij bovenstaande media query heb ik gekeken naar vanaf waar mijn layout niet mee
 
 Vanaf grotere schermen, in dit geval 850px, wil ik niet meer dat de content in één kolom in het midden staat dus maak ik nu gebruik van flex en grid om de content naast elkaar te zetten.
 
-### 5-10-2023
+### 🗓️ 5 oktober 2023
 
 Onder de h1 heb ik een paar filter opties toegevoegd. Hier zou je eventueel later op kunnen klikken zodat alleen de uitleengeschiedenis van het geselecteerde filter te zien is.
 
@@ -73,7 +73,7 @@ Ik heb voor de filters een div gemaakt met de class "buttons" en daarin de 3 but
 
 Ook heb ik bij de media queries de pixels veranderd naar een EM unit. Nu is 520px 32em, en 850px 53em.
 
-### 9-10-2023
+### 🗓️ 9 oktober 2023
 
 Ik heb de kleur van de filter buttons veranderd naar een rode achtergrond met witte tekst zodat ze meer opvallen dan de andere buttons.
 ```CSS
