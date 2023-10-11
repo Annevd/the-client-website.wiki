@@ -91,3 +91,98 @@ Ook heb ik doorgelinkt naar de websites van mijn groepsgenoten.
   </a>
 </li>
 ```
+
+### 🗓️ 11 oktober 2023
+
+Na feedback van onze opdrachtgever dat het fijn is om op elke pagina een zoekfunctie te hebben, heb ik een zoekbalk aan mijn pagina toegevoegd.
+Dit heb ik gedaan met een form element en daarna styling in CSS gegeven met hetzelfde design als de rest van mijn pagina.
+
+```HTML
+<form action="#">
+  <input type="text" placeholder="Zoek..." name="search">
+  <i class='bx bx-search'></i>
+</form>
+```
+```CSS
+form {
+  margin-bottom: 2rem;
+  padding-left: 1rem;
+  text-align: center;
+}
+
+form i {
+  border-radius: 1rem;
+  color: var(--text-color);
+  font-size: 1.2rem;
+}
+
+input {
+  padding: 0.5rem 0.5rem;
+  border-radius: 1rem;
+  border: none;
+  font-family: AvenirMedium;
+  color: var(--text-color);
+  font-size: 1rem;
+  outline: 0;
+}
+```
+
+Ook heb ik een pop-upvenster toegevoegd als je op de info knop onder de boeken klikt. Hier kan je meer informatie lezen over wanneer je de boeken hebt uitgeleend en weer ingeleverd. Dit heb ik gedaan met een div met daarop de class .overlay, die ik gebruik om de popup te positioneren. De div daarin met de class .popup, gebruik ik om de popup met alle tekst erin daadwerkelijk ook weer te geven. 
+In de button (a href="#popup1") link ik naar de popup zodat hij verschijnt als je erop klikt.
+
+```HTML
+<div id="popup1" class="overlay">
+  <div class="popup">
+     <h2>Informatie</h2>
+     <a class="close" href="#">&times;</a>
+     <p>Uitgeleend op 1 oktober juni 2023</p>
+     <p>Ingelevered op 10 oktober 2023</p>
+  </div>
+</div>
+```
+
+```CSS
+body:has(.overlay:target) main {
+    overflow: hidden;
+    height: 100vh;
+}
+
+.overlay {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.2);
+  visibility: hidden;
+  opacity: 0;
+}
+
+.overlay:target {
+  visibility: visible;
+  opacity: 1;
+  z-index: 1;
+}
+
+.popup {
+  position: relative;
+  margin: 6em auto;
+  padding: 2em;
+  background: #fff;
+  border-radius: 1rem;
+  width: 90%;
+}
+
+.popup .close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--primary-color);
+  transition: all 200ms;
+}
+```
