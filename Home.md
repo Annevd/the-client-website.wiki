@@ -6,3 +6,5 @@ Welkom bij mijn the-client-site wiki!
 * [🔨 Bouwen](https://github.com/Annevd/the-client-website/wiki/Bouwen)
 * [⌨️ Testen](https://github.com/Annevd/the-client-website/wiki/Testen)
 * [📁 Integreren](https://github.com/Annevd/the-client-website/wiki/Integreren)
+
+* [🏃‍♀️ Sprint review](https://github.com/Annevd/the-client-website/wiki/Sprint-review)
