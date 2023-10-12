@@ -22,5 +22,6 @@ Daarbij heb ik alle functies aanwezig op mijn pagina toegelicht en laten zien ho
 * Pijltjes links en rechts in plaats van een scrollbar.
 * Niet teveel tekst
 
+Daarna hebben we het over de volgende functies gehad waar we aan zouden kunnen werken en deze bij de to-do list gezet.
 We hebben tot slot met de opdrachtgever afgesproken om elke maandag 12:00 een inloopspreekuur te houden voor eventuele vragen of andere zaken.
 
